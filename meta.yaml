@@ -6,7 +6,7 @@ package:
   version: {{ version }}
 
 source:
-  url: https://pypi.io/packages/source/{{ name[0] }}/{{ name }}/django-sitetree-{{ version }}.tar.gz
+  url: https://files.pythonhosted.org/packages/ad/60/94c5205c1a8ef400a895c08e7a02b799db3cf1893c93c3091ecd78e40dac/django_sitetree-1.20.0.tar.gz
   sha256: eb99097a1ba91cbacfe7ae086934066e8c08bca8849cc41e2161f3d5baf82df9
 
 build:
