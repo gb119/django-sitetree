@@ -1,5 +1,5 @@
 {% set name = "django-sitetree" %}
-{% set version = "1.18.0" %}
+{% set version = "1.20.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.io/packages/source/{{ name[0] }}/{{ name }}/django-sitetree-{{ version }}.tar.gz
-  sha256: 11228c67f27a4243921b9473d4212a588714c0038698673073e564375640021e
+  sha256: eb99097a1ba91cbacfe7ae086934066e8c08bca8849cc41e2161f3d5baf82df9
 
 build:
   noarch: python
